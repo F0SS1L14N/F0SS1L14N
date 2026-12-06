@@ -6,7 +6,7 @@ im a lazy bum and my gif wont fucking embed</p>
 
 [DNI LIST /SRS](https://pronouns.cc/@f0ss1l14n)</p>
 [about me](https://youtu.be/UcNo7bOVKtU?list=RDUcNo7bOVKtU)</p>
-[the most comforting thing ever to me](https://tenor.com/rc4K6ImDfGW.gif)</p>
+[the most comforting thing ever to me](https://youtu.be/UcNo7bOVKtU?list=RDUcNo7bOVKtU)</p>
 
 [shellvision](https://youtu.be/UcNo7bOVKtU?list=RDUcNo7bOVKtU)</p> 
 [shellvision](https://youtu.be/UcNo7bOVKtU?list=RDUcNo7bOVKtU)</p> 
