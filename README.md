@@ -1,5 +1,5 @@
 <div align="center">
-<img width="1200" height="80" alt="btikrjc" src="https://github.com/user-attachments/assets/81881ee5-9693-4057-bb8f-1e1322aebd97" />
+<img width="1000" height="100" alt="hivee" src="https://github.com/user-attachments/assets/8c2687cf-6329-4ff0-aef2-d822fabc4f0e" />
 
 im a lazy bum and my gif wont fucking embed</p>
 
