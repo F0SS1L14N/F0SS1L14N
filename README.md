@@ -2,7 +2,7 @@
 <img width="1000" height="100" alt="hivee" src="https://github.com/user-attachments/assets/8c2687cf-6329-4ff0-aef2-d822fabc4f0e" />
 
 im a lazy bum so this sucks and my gif wont fucking embed</p>
-
+im also afraid of ai + art theft 🙁
 
 [DNI LIST /SRS](https://pronouns.cc/@f0ss1l14n)</p>
 [about me](https://youtu.be/UcNo7bOVKtU?list=RDUcNo7bOVKtU)</p>
