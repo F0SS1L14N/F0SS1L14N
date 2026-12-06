@@ -22,4 +22,4 @@ im a lazy bum and my gif wont fucking embed</p>
 
 <div align="right"> 
   
-<img width="100" height="100" alt="fat" src="https://github.com/user-attachments/assets/90dfff3a-9e19-474a-9df8-0658a8505f39" />
+hi fat thing...<img width="100" height="100" alt="fat" src="https://github.com/user-attachments/assets/90dfff3a-9e19-474a-9df8-0658a8505f39" />
